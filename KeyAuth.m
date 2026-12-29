@@ -72,3 +72,4 @@ __attribute__((constructor)) static void initKeyGate(void) {
         else showPrompt(nil);
     });
 }
+__attribute__((visibility("default"))) void KeyAuth_EnforceProtection(void) {}
